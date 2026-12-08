@@ -5,7 +5,7 @@
   Windows Community Toolkit
 </h1>
 
-The Windows Community Toolkit is a collection of controls, helpers, and extensions for building apps with [WinUI 2](https://aka.ms/winuigithub), [WinUI 3](https://aka.ms/winui3), and [Uno Platform](https://platform.uno).
+The Windows Community Toolkit is a collection of controls, helpers, and extensions for building apps with [WinUI for UWP](https://aka.ms/winuigithub), [WinUI](https://aka.ms/winui3), and [Uno Platform](https://platform.uno).
 
 ## Get started
 
@@ -18,7 +18,7 @@ We provide separate NuGet packages for the supported targets of each component: 
 
 The [component list](./docs/component-list.md) shows which package variants are currently published.
 
-## Windows Community Toolkit gallery app
+## Windows Community Toolkit Gallery app
 
 Try the [Windows Community Toolkit Gallery](https://aka.ms/windowstoolkitapp) from the Microsoft Store.
 
