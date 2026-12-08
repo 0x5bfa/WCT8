@@ -1,41 +1,46 @@
 # Contributing to the Windows Community Toolkit
 
-In the next few steps, you will be able to see a glimpse of ways you can contribute to the Windows Community Toolkit.
+We welcome bug reports, fixes, documentation, samples, and feature proposals. This guide explains where to start and how to get a change reviewed.
 
-> [!IMPORTANT]
-> It is highly recommended to visit [Windows Community Toolkit Wiki](https://aka.ms/wct/wiki) where you can find complete and detail-oriented content of this page.
+## Choose the right path
 
-## Questions <a name="question"></a>
+### I have a question
 
-Due to the high volume of incoming issues please keep our GitHub issues for bug reports. For general questions, use [Discussions](https://github.com/CommunityToolkit/Windows/discussions) or there is a higher chance of getting your question answered on [StackOverflow](https://stackoverflow.com/questions/tagged/windows-community-toolkit) where questions should be tagged with the tag `windows-community-toolkit`.
+Use [GitHub Discussions Q&A](https://github.com/CommunityToolkit/Windows/discussions/categories/q-a) for usage questions, and search existing discussions first. You can also join the [Windows App Community Discord server](https://windowsappcommunity.com/discord). Please do not open a GitHub issue for a question.
 
-For missing documentation related question, please file an issue at [Microsoft Docs](https://github.com/MicrosoftDocs/CommunityToolkit/issues).
+### I found a bug
 
-## Fix a Bug <a name="bug"></a>
+1. Search [existing issues](https://github.com/CommunityToolkit/Windows/issues) to see whether it has already been reported.
+2. If it is new, use the [bug report form](https://github.com/CommunityToolkit/Windows/issues/new?template=bug.yml). Include the Toolkit version, target framework, device and OS, SDK or Visual Studio version, expected and actual behavior, and steps or a small project that reproduces the problem.
+3. If you are unsure whether the behavior is a Toolkit bug, ask in [Discussions Q&A](https://github.com/CommunityToolkit/Windows/discussions/categories/q-a) first.
+4. If you want to fix it, say so in the issue form or discussion and wait until a maintainer assigns the issue to you before opening a PR.
 
-If you find any bug, you can help the community by [submitting an issue](https://github.com/CommunityToolkit/Windows/issues/new?template=bug_report.md&labels=bug+:bug:&title=[Bug]). Once the issue is filed, feel free to start working on the PR and submit a PR.
+The issue form routes platform-specific problems to the right project. For issues in Windows App SDK, see [Windows App SDK](https://aka.ms/windowsappsdk); for issues specific to Uno on non-Windows platforms, see [Uno Platform](https://github.com/unoplatform/uno).
 
-## Good First Issue <a name="issue"></a>
+### I want to propose a feature
 
-If this is your first time contributing to the Windows Community Toolkit (_WCT_) and do not have advanced level programming experience, we have got you covered 💥 WCT has a list of [good first issue](https://github.com/CommunityToolkit/Windows/labels/good%20first%20issue) that can be a great entryway to find and fix any issues that best fit your expertise or technical background.
+Search or start a discussion in [Windows Community Toolkit Labs](https://github.com/CommunityToolkit/Labs-Windows/discussions?discussions_q=category%3AExperiments+category%3AIdeas+category%3AProposals). Describe the problem, who would benefit, and the behavior you have in mind. Wait for maintainer feedback and approval before implementing a new feature. Link the approval discussion in the PR.
 
-## Help Wanted <a name="help"></a>
+### I want to work on an existing issue
 
-WCT also has a list of issues that are labeled as [help wanted](https://github.com/CommunityToolkit/Windows/labels/help%20wanted). The level of complexity in the list can vary but if you have an advanced level of programming experience, feel free to jump in to solve these issues.
+Start with issues labeled [good first issue](https://github.com/CommunityToolkit/Windows/labels/good%20first%20issue) or [help wanted](https://github.com/CommunityToolkit/Windows/labels/help%20wanted). Read the discussion, ask questions if the scope is unclear, and request assignment before you begin. Keep one issue per PR unless the changes are closely related.
 
-## Add New Feature <a name="feature"></a>
+### I want to improve documentation or samples
 
-* To contribute a new feature, fill out the [Feature Request Template](https://github.com/CommunityToolkit/Labs-Windows/discussions) in our Labs Discussions and provide detailed information to express your idea or proposal.
-* Once the Feature Request is submitted, it will be open for discussion.
-* If it gets approved by the team, proceed to submit a PR of the proposed Feature.
-* If the PR contains an error-free code and the reviewer signs off, the PR will be merged.
+Toolkit component documentation and samples live under `components/<Component>/samples/`. Small documentation or typo fixes can be submitted as a PR without an assigned issue. For larger documentation changes, new samples, or component work, first open or get assigned an issue so maintainers can agree on the scope.
 
-## Add or Improve Documentation <a name="docs"></a>
+The sample index is generated. If you change component documentation, sample XAML, or sample code, follow the [sample index guide](../catalog/README.md) and regenerate `catalog/toolkit-samples.json` with the change. Do not edit the generated file by hand.
 
-Due to the involvement of multiple steps to add or improve documents; it is required to visit [Windows Community Toolkit Wiki](https://aka.ms/wct/wiki) and follow contribution guidelines.
+## Set up your workspace
 
-## Create, Submit or Review Pull Request <a name="pr"></a>
+Follow the [Quick Start](https://github.com/CommunityToolkit/Windows/wiki/Quick-Start) to set up your development workspace.
 
-Anyone can create a Pull Request by forking the Windows Community Toolkit Repository. Here is how you can [Create a Pull Request from fork](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork). Once you fork the Windows Community Toolkit repo, it is essential to create all changes in the feature branch of your forked repository. If you have the changes in the forked feature branch, you can then create a Pull Request in the main Windows Community Toolkit.
+## Open a pull request
 
-Please visit [Windows Community Toolkit Wiki](https://aka.ms/wct/wiki) for detailed information and steps it requires to Submit or Review Pull Request.
+Follow the [Create and Submit Pull Request](https://github.com/CommunityToolkit/Windows/wiki/Create-and-Submit-PullRequest) guide to create and submit a pull request.
+
+## Code of conduct
+
+This project has adopted the code of conduct defined by the [Contributor Covenant](http://contributor-covenant.org/)
+to clarify expected behavior in our community.
+For more information see the [.NET Foundation Code of Conduct](../CODE_OF_CONDUCT.md).

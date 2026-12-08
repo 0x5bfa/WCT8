@@ -1,118 +1,457 @@
 # Component and NuGet package list
 
-Each item links to its documentation. UWP and WinUI badges show the current NuGet version and link to the package. Packages with multiple documented items appear on multiple rows.
-
-An em dash indicates that no Uno package is currently published.
+Each item links to Microsoft Learn. The UWP, WinUI, and Uno columns link to NuGet packages and show their current versions. An em dash indicates that no Uno package is currently published.
 
 ## Individual controls
 
-| Item | UWP | WinUI | Uno |
-| --- | --- | --- | --- |
-| [CameraPreview](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/camerapreview/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.CameraPreview"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.CameraPreview.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.CameraPreview"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.CameraPreview.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [ColorPicker](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/colorpicker/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.ColorPicker"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.ColorPicker.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.ColorPicker"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.ColorPicker.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [ContentSizer](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/contentsizer) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Sizers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Sizers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [GridSplitter](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/gridsplitter) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Sizers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Sizers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [HeaderedContentControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headeredcontentcontrol) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.HeaderedControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.HeaderedControls.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.HeaderedControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.HeaderedControls.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [HeaderedItemsControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headereditemscontrol) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.HeaderedControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.HeaderedControls.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.HeaderedControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.HeaderedControls.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [HeaderedTreeView](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headeredtreeview) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.HeaderedControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.HeaderedControls.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.HeaderedControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.HeaderedControls.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [ImageCropper](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/imagecropper/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.ImageCropper"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.ImageCropper.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.ImageCropper"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.ImageCropper.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [LayoutTransformControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/layouttransformcontrol/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.LayoutTransformControl"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.LayoutTransformControl.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.LayoutTransformControl"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.LayoutTransformControl.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [MetadataControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/metadatacontrol/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.MetadataControl"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.MetadataControl.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.MetadataControl"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.MetadataControl.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [PropertySizer](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/propertysizer) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Sizers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Sizers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [RadialGauge](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/radialgauge/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.RadialGauge"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.RadialGauge.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.RadialGauge"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.RadialGauge.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [RangeSelector](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/rangeselector/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.RangeSelector"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.RangeSelector.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.RangeSelector"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.RangeSelector.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [RichSuggestBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/richsuggestbox/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.RichSuggestBox"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.RichSuggestBox.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.RichSuggestBox"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.RichSuggestBox.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Segmented](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/segmented/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Segmented"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Segmented.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Segmented"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Segmented.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [SettingsCard](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/settingscontrols/settingscard) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.SettingsControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.SettingsControls.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.SettingsControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.SettingsControls.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [SettingsExpander](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/settingscontrols/settingsexpander) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.SettingsControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.SettingsControls.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.SettingsControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.SettingsControls.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Sizer overview](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/sizercontrols) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Sizers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Sizers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [TabbedCommandBar](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/tabbedcommandbar/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.TabbedCommandBar"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.TabbedCommandBar.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.TabbedCommandBar"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.TabbedCommandBar.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [TokenizingTextBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/tokenizingtextbox/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.TokenizingTextBox"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.TokenizingTextBox.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.TokenizingTextBox"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.TokenizingTextBox.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/camerapreview/">CameraPreview</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.CameraPreview"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.CameraPreview.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.CameraPreview"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.CameraPreview.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/colorpicker/">ColorPicker</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.ColorPicker"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.ColorPicker.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.ColorPicker"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.ColorPicker.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headeredcontentcontrol">HeaderedContentControl</a></td>
+      <td rowspan="3"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.HeaderedControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.HeaderedControls.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="3"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.HeaderedControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.HeaderedControls.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="3">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headereditemscontrol">HeaderedItemsControl</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headeredtreeview">HeaderedTreeView</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/imagecropper/">ImageCropper</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.ImageCropper"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.ImageCropper.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.ImageCropper"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.ImageCropper.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/layouttransformcontrol/">LayoutTransformControl</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.LayoutTransformControl"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.LayoutTransformControl.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.LayoutTransformControl"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.LayoutTransformControl.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/metadatacontrol/">MetadataControl</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.MetadataControl"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.MetadataControl.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.MetadataControl"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.MetadataControl.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/radialgauge/">RadialGauge</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.RadialGauge"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.RadialGauge.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.RadialGauge"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.RadialGauge.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/rangeselector/">RangeSelector</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.RangeSelector"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.RangeSelector.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.RangeSelector"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.RangeSelector.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/richsuggestbox/">RichSuggestBox</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.RichSuggestBox"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.RichSuggestBox.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.RichSuggestBox"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.RichSuggestBox.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/segmented/">Segmented</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Segmented"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Segmented.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Segmented"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Segmented.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/settingscontrols/settingscard">SettingsCard</a></td>
+      <td rowspan="2"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.SettingsControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.SettingsControls.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="2"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.SettingsControls"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.SettingsControls.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="2">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/settingscontrols/settingsexpander">SettingsExpander</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/contentsizer">ContentSizer</a></td>
+      <td rowspan="4"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Sizers.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="4"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Sizers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Sizers.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="4">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/gridsplitter">GridSplitter</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/propertysizer">PropertySizer</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/sizercontrols">Sizer overview</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/tabbedcommandbar/">TabbedCommandBar</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.TabbedCommandBar"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.TabbedCommandBar.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.TabbedCommandBar"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.TabbedCommandBar.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/tokenizingtextbox/">TokenizingTextBox</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.TokenizingTextBox"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.TokenizingTextBox.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.TokenizingTextBox"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.TokenizingTextBox.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Primitive controls
 
-| Item | UWP | WinUI | Uno |
-| --- | --- | --- | --- |
-| [ConstrainedBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/constrainedbox) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [DockPanel](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/dockpanel) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [StaggeredLayout](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/staggeredlayout) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [StaggeredPanel](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/staggeredpanel) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [SwitchPresenter](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/switchpresenter) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [UniformGrid](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/uniformgrid) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [WrapLayout](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/wraplayout) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [WrapPanel](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/wrappanel) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/constrainedbox">ConstrainedBox</a></td>
+      <td rowspan="8"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Controls.Primitives.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="8"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Controls.Primitives"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Controls.Primitives.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="8">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/dockpanel">DockPanel</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/staggeredlayout">StaggeredLayout</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/staggeredpanel">StaggeredPanel</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/switchpresenter">SwitchPresenter</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/uniformgrid">UniformGrid</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/wraplayout">WrapLayout</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/wrappanel">WrapPanel</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Collections
 
-| Item | UWP | WinUI | Uno |
-| --- | --- | --- | --- |
-| [AdvancedCollectionView](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/collections/advancedcollectionview) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Collections"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Collections.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Collections"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Collections.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [IncrementalLoadingCollection](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/collections/incrementalloadingcollection) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Collections"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Collections.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Collections"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Collections.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/collections/advancedcollectionview">AdvancedCollectionView</a></td>
+      <td rowspan="2"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Collections"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Collections.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="2"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Collections"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Collections.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="2">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/collections/incrementalloadingcollection">IncrementalLoadingCollection</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Extensions
 
-| Item | UWP | WinUI | Uno |
-| --- | --- | --- | --- |
-| [Array Extensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/arrayextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Attached Drop Shadow](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/attacheddropshadow) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Composition Visual Extensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/visualextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [DependencyObjectExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/dependencyobjectextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [DispatcherQueueExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/dispatcherqueueextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [DispatcherQueueTimerExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/dispatcherqueuetimerextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [EnumValuesExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/enumvaluesextension) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [FrameworkElement Extensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/frameworkelementextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [HyperlinkExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/hyperlinkextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Icon extensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/iconmarkupextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [ListViewExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/listviewextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Matrix Extensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/matrixextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [NullableBoolExtension](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/nullableboolextension) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [OnDeviceExtension](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/ondeviceextension) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [ScrollViewerExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/scrollviewerextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Shadow animations](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/shadowanimations) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Shadows overview](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/attachedshadows) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [String Extensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/stringextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [TextBoxExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/textboxextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Transform Extensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/transformextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [UIElementExtensions](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/uielementextensions) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/arrayextensions">Array Extensions</a></td>
+      <td rowspan="21"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Extensions.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="21"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Extensions"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Extensions.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="21">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/attacheddropshadow">Attached Drop Shadow</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/visualextensions">Composition Visual Extensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/dependencyobjectextensions">DependencyObjectExtensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/dispatcherqueueextensions">DispatcherQueueExtensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/dispatcherqueuetimerextensions">DispatcherQueueTimerExtensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/enumvaluesextension">EnumValuesExtensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/frameworkelementextensions">FrameworkElement Extensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/hyperlinkextensions">HyperlinkExtensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/iconmarkupextensions">Icon extensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/listviewextensions">ListViewExtensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/matrixextensions">Matrix Extensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/nullableboolextension">NullableBoolExtension</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/ondeviceextension">OnDeviceExtension</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/scrollviewerextensions">ScrollViewerExtensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/shadowanimations">Shadow animations</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/attachedshadows">Shadows overview</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/stringextensions">String Extensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/textboxextensions">TextBoxExtensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/transformextensions">Transform Extensions</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/extensions/uielementextensions">UIElementExtensions</a></td>
+    </tr>
+  </tbody>
+</table>
 
-## Helpers and converters
+## Helpers
 
-| Item | UWP | WinUI | Uno |
-| --- | --- | --- | --- |
-| [CameraHelper](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/camerahelper) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Helpers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Helpers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [ColorHelper](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/colorhelper) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Helpers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Helpers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Converters](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/converters/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Converters"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Converters.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Converters"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Converters.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [DesignTimeHelpers](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/designtimehelper) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Helpers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Helpers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [NetworkHelper](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/networkhelper) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Helpers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Helpers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [ScreenUnitHelper](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/screenunithelper) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Helpers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Helpers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Theme Listener](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/themelistener) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Helpers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Helpers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [WeakEventListener](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/weakeventlistener) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Helpers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Helpers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/camerahelper">CameraHelper</a></td>
+      <td rowspan="7"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Helpers.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="7"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Helpers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Helpers.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="7">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/colorhelper">ColorHelper</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/designtimehelper">DesignTimeHelpers</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/networkhelper">NetworkHelper</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/screenunithelper">ScreenUnitHelper</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/themelistener">Theme Listener</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/helpers/weakeventlistener">WeakEventListener</a></td>
+    </tr>
+  </tbody>
+</table>
 
-## Animations, behaviors, and triggers
+## Converters
 
-| Item | UWP | WinUI | Uno |
-| --- | --- | --- | --- |
-| [AnimationSet](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/behaviors/animationset) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Behaviors.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Behaviors.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Behaviors](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/behaviors/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Behaviors.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Behaviors.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Connected Animations](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/animations/connectedanimations) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Animations"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Animations.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Animations"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Animations.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Header Behaviors](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/behaviors/headerbehaviors) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Behaviors.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Behaviors.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Implicit Animations](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/animations/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Animations"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Animations.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Animations"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Animations.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [StackedNotificationsBehavior](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/behaviors/stackednotificationsbehavior) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Behaviors.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Behaviors.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Triggers](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/triggers/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Triggers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Triggers.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Triggers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Triggers.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/converters/">Converters</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Converters"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Converters.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Converters"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Converters.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+## Animations
+
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/animations/connectedanimations">Connected Animations</a></td>
+      <td rowspan="2"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Animations"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Animations.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="2"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Animations"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Animations.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="2">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/animations/">Implicit Animations</a></td>
+    </tr>
+  </tbody>
+</table>
+
+## Behaviors
+
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/behaviors/animationset">AnimationSet</a></td>
+      <td rowspan="4"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Behaviors.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="4"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Behaviors"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Behaviors.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="4">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/behaviors/">Behaviors</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/behaviors/headerbehaviors">Header Behaviors</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/behaviors/stackednotificationsbehavior">StackedNotificationsBehavior</a></td>
+    </tr>
+  </tbody>
+</table>
+
+## Triggers
+
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/triggers/">Triggers</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Triggers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Triggers.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Triggers"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Triggers.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Media
 
-| Item | UWP | WinUI | Uno |
-| --- | --- | --- | --- |
-| [Attached Card Shadow](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/attachedcardshadow) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Media.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Media.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [Brushes](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/brushes) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Media.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Media.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [EffectAnimations](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/effectanimations) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Media.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Media.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [PipelineBrush](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/pipelinebrush) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Media.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Media.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
-| [PipelineVisualFactory](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/pipelinevisualfactory) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Media.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Media.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/attachedcardshadow">Attached Card Shadow</a></td>
+      <td rowspan="5"><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.Media.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td rowspan="5"><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.Media"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.Media.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td rowspan="5">—</td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/brushes">Brushes</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/effectanimations">EffectAnimations</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/pipelinebrush">PipelineBrush</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/media/pipelinevisualfactory">PipelineVisualFactory</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Developer tools
 
-| Item | UWP | WinUI | Uno |
-| --- | --- | --- | --- |
-| [Developer Tools](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/developertools/) | <a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.DeveloperTools"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.DeveloperTools.svg?label=UWP" alt="UWP NuGet version" /></a> | <a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.DeveloperTools"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.DeveloperTools.svg?label=WinUI" alt="WinUI NuGet version" /></a> | — |
+<table>
+  <thead>
+    <tr>
+      <th>Item (Microsoft Learn)</th>
+      <th>UWP</th>
+      <th>WinUI</th>
+      <th>Uno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/developertools/">Developer Tools</a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.Uwp.DeveloperTools"><img src="https://img.shields.io/nuget/v/CommunityToolkit.Uwp.DeveloperTools.svg?label=UWP" alt="UWP NuGet version" /></a></td>
+      <td><a href="https://www.nuget.org/packages/CommunityToolkit.WinUI.DeveloperTools"><img src="https://img.shields.io/nuget/v/CommunityToolkit.WinUI.DeveloperTools.svg?label=WinUI" alt="WinUI NuGet version" /></a></td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
