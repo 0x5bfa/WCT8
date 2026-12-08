@@ -12,15 +12,11 @@ The Windows Community Toolkit is a collection of controls, helpers, and extensio
 - [Get started with the Windows Community Toolkit](https://docs.microsoft.com/dotnet/communitytoolkit/windows/getting-started)
 - [Migration guide for versions before 8.0](https://aka.ms/toolkit/windows/migration)
 
-## NuGet packages
+## Consuming packages
 
-Choose the package that matches your UI framework:
+We provide separate NuGet packages for the supported targets of each component: WinUI for UWP (WinUI 2), WinUI (Windows App SDK / WinUI 3), and Uno Platform.
 
-- `CommunityToolkit.Uwp.*` for WinUI for UWP
-- `CommunityToolkit.WinUI.*` for WinUI
-- `CommunityToolkit.Uno.*` for Uno Platform
-
-Package availability varies by component; check its documentation for supported frameworks.
+The [component list](./docs/component-list.md) shows which package variants are currently published.
 
 ## Windows Community Toolkit gallery app
 
@@ -30,11 +26,6 @@ Try the [Windows Community Toolkit Gallery](https://aka.ms/windowstoolkitapp) fr
   <img src="docs/images/gallery.png" alt="Windows Community Toolkit Gallery" width="480" />
 </p>
 
-## Contribute
+## Contributing
 
-See the [contribution guide](Contributing.md) for details.
-
-- [Issues labeled help wanted](https://github.com/CommunityToolkit/Windows/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22)
-- [Windows Community Toolkit Labs](https://aka.ms/toolkit/labs/windows)
-- [GitHub Discussions](https://github.com/CommunityToolkit/Windows/discussions)
-- [Code of Conduct](CODE_OF_CONDUCT.md)
+We welcome feedback and contributions! We ask that before you start work on a feature that you would like to contribute, please read [our Contributor's Guide](docs/CONTRIBUTING.md).
